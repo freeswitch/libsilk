@@ -28,7 +28,6 @@ jobs:
         version:
           - trixie
           - bookworm
-          - buster
         platform:
           - name: amd64
             runner: ubuntu-latest
